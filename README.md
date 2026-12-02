@@ -25,4 +25,4 @@ Watch the webinar to learn more about pricing data collection and follow the ste
 
 The webinar recording will be uploaded soon on our [<u>web</u>](https://oxylabs.io/resources/webinars?utm_source=github&utm_medium=referral&utm_content=pricing-data-collection-from-ecommerce-stores&groupid=877), next to all other web scraping-related webinars. If you stumbled here before the 10th of May, you can still watch this webinar live. Make sure to [<u>register</u>](https://www.bigmarker.com/oxylabs/Driving-E-Commerce-Success-Through-Pricing-Data-Are-You-Getting-It-Right?)!
 
-We wish you a smooth data collection, and if you have any questions, feel free to reach out to us at support@oxylabs.io or by live chat on our [<u>dashboard</u>](https://dashboard.oxylabs.io/en/registration). 
+We wish you a smooth data collection, and if you have any questions, feel free to reach out to us at support@oxylabs.io or by live chat on our [<u>dashboard</u>](https://dashboard.oxylabs.io/en/registration?utm_source=github&utm_medium=referral&utm_content=pricing-data-collection-from-ecommerce-stores&groupid=877). 
